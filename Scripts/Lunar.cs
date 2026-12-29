@@ -429,7 +429,7 @@ namespace Sonic853.Udon.CnLunar
                 lunarMonth = 12;
                 lunarYear--;
                 GetMonthLeapMonthLeapDays(lunarYear, lunarMonth, out var monthDay, out var leapMonth, out var leapDays, out monthDaysList);
-                while (Mathf.Abs(_spanDays) >= monthDay)
+                while (Mathf.Abs(_spanDays) > monthDay)
                 {
                     _spanDays += monthDay;
                     lunarMonth--;
